@@ -1,0 +1,211 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "copy": "Copiar",
+    "print": "Imprimir",
+    "share": "Compartir",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar",
+    "reset": "Reiniciar"
+  },
+  "navigation": {
+    "new": "Nueva Evidencia",
+    "history": "Historial",
+    "verify": "Verificar"
+  },
+  "upload": {
+    "title": "Subir y Certificar Evidencia",
+    "dragDrop": "Arrastra un archivo aquí o haz clic para seleccionar",
+    "dropHere": "Suelta el archivo aquí",
+    "clickToSelect": "Haz clic para seleccionar",
+    "supportedFormats": "Formatos soportados: {{formats}}",
+    "maxSize": "Tamaño máximo: {{size}}",
+    "success": {
+      "title": "¡Archivo cargado exitosamente!"
+    },
+    "error": {
+      "title": "Error al cargar archivo"
+    },
+    "actions": {
+      "remove": "Quitar archivo",
+      "tryAgain": "Intentar de nuevo"
+    },
+    "validationError": {
+      "required": "Debes seleccionar un archivo",
+      "tooLarge": "El archivo es demasiado grande (máx. {{size}})",
+      "invalidType": "Tipo de archivo no permitido"
+    }
+  },
+  "hash": {
+    "calculating": "Calculando hash...",
+    "progress": "Progreso: {{percentage}}%",
+    "completed": "Hash calculado",
+    "sha256": "SHA-256",
+    "copyHash": "Copiar hash",
+    "hashCopied": "Hash copiado al portapapeles"
+  },
+  "metadata": {
+    "title": "Título",
+    "titlePlaceholder": "Título opcional para la evidencia",
+    "tag": "Etiqueta",
+    "tagPlaceholder": "Etiqueta de categorización",
+    "note": "Notas",
+    "notePlaceholder": "Notas adicionales sobre la evidencia",
+    "validation": {
+      "titleTooLong": "El título no puede superar los {{max}} caracteres",
+      "tagTooLong": "La etiqueta no puede superar los {{max}} caracteres",
+      "noteTooLong": "Las notas no pueden superar los {{max}} caracteres"
+    }
+  },
+  "certificate": {
+    "title": "Certificado de Evidencia",
+    "certify": "Certificar Evidencia",
+    "certified": "Evidencia Certificada",
+    "id": "ID de Certificado",
+    "hash": "Hash SHA-256",
+    "filename": "Nombre del archivo",
+    "size": "Tamaño",
+    "date": "Fecha de certificación",
+    "qrCode": "Código QR",
+    "verifyUrl": "URL de verificación",
+    "copyId": "Copiar ID",
+    "idCopied": "ID copiado al portapapeles"
+  },
+  "history": {
+    "title": "Historial de Evidencias",
+    "noResults": "No hay evidencias registradas",
+    "noResultsDescription": "Comienza subiendo tu primera evidencia digital",
+    "noResultsFiltered": "No se encontraron resultados",
+    "tryDifferentFilters": "Intenta con diferentes filtros o términos de búsqueda",
+    "search": {
+      "placeholder": "Buscar por nombre, título o hash..."
+    },
+    "filters": {
+      "allTags": "Todas las etiquetas",
+      "clear": "Limpiar filtros"
+    },
+    "view": {
+      "cards": "Tarjetas",
+      "table": "Tabla"
+    },
+    "results": {
+      "count": "{{count}} de {{total}} evidencias"
+    },
+    "table": {
+      "date": "Fecha",
+      "filename": "Archivo",
+      "size": "Tamaño",
+      "hash": "Hash",
+      "tag": "Etiqueta",
+      "actions": "Acciones"
+    },
+    "pagination": {
+      "page": "Página {{current}} de {{total}}",
+      "showing": "Mostrando {{start}}-{{end}} de {{total}} resultados",
+      "previous": "Anterior",
+      "next": "Siguiente"
+    }
+  },
+  "verify": {
+    "title": "Verificar Evidencia",
+    "subtitle": "Introduce un ID o hash para verificar una evidencia",
+    "inputPlaceholder": "ID del certificado o hash SHA-256...",
+    "verifyButton": "Verificar",
+    "result": {
+      "match": "✓ Verificación exitosa",
+      "mismatch": "✗ No se encontró coincidencia",
+      "error": "Error durante la verificación"
+    },
+    "details": {
+      "found": "Evidencia encontrada:",
+      "certified": "Certificada el {{date}}",
+      "viewCertificate": "Ver certificado completo"
+    }
+  },
+  "duplicate": {
+    "detected": "Duplicado detectado",
+    "message": "Ya existe una evidencia con el mismo hash",
+    "viewExisting": "Ver evidencia existente"
+  },
+  "toast": {
+    "fileCopied": "Archivo copiado al portapapeles",
+    "evidenceCertified": "Evidencia certificada exitosamente",
+    "verificationComplete": "Verificación completada",
+    "exportComplete": "Exportación completada",
+    "operationFailed": "La operación falló",
+    "duplicateDetected": "Se detectó un archivo duplicado"
+  },
+  "theme": {
+    "toggle": "Cambiar tema",
+    "light": "Tema claro",
+    "dark": "Tema oscuro"
+  },
+  "language": {
+    "toggle": "Cambiar idioma",
+    "spanish": "Español",
+    "english": "English"
+  },
+  "print": {
+    "title": "Certificado de Evidencia Digital",
+    "subtitle": "Documento oficial de certificación",
+    "footer": "Este documento certifica la integridad de la evidencia digital mediante hash criptográfico SHA-256"
+  },
+  "dashboard": {
+    "hero": {
+      "badge": "Certificación Digital Segura",
+      "title": "Protege y Certifica tu Evidencia Digital",
+      "subtitle": "Sistema avanzado de notarización que garantiza la integridad de tus archivos mediante tecnología criptográfica SHA-256",
+      "cta": {
+        "primary": "Certificar Evidencia",
+        "secondary": "Ver Demostración"
+      }
+    },
+    "stats": {
+      "total": "Total de Evidencias",
+      "verified": "Verificaciones Exitosas",
+      "monthly": "Este Mes"
+    },
+    "actions": {
+      "newEvidence": "Nueva Evidencia",
+      "verify": "Verificar",
+      "history": "Ver Historial"
+    },
+    "features": {
+      "security": {
+        "title": "Máxima Seguridad",
+        "description": "Protección criptográfica SHA-256 que garantiza la integridad de tus archivos"
+      },
+      "speed": {
+        "title": "Procesamiento Rápido",
+        "description": "Certificación instantánea con tecnología Web Workers para máximo rendimiento"
+      },
+      "privacy": {
+        "title": "Privacidad Total",
+        "description": "Tus archivos nunca salen de tu dispositivo, procesamiento 100% local"
+      },
+      "accessibility": {
+        "title": "Accesible para Todos",
+        "description": "Interfaz intuitiva y accesible, compatible con lectores de pantalla"
+      }
+    },
+    "recent": {
+      "title": "Evidencias Recientes",
+      "empty": "No hay evidencias recientes",
+      "viewAll": "Ver todas"
+    }
+  },
+  "nav": {
+    "dashboard": "Inicio",
+    "newEvidence": "Nueva Evidencia",
+    "history": "Historial",
+    "verify": "Verificar"
+  }
+}

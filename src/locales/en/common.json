@@ -1,0 +1,211 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "copy": "Copy",
+    "print": "Print",
+    "share": "Share",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "reset": "Reset"
+  },
+  "navigation": {
+    "new": "New Evidence",
+    "history": "History",
+    "verify": "Verify"
+  },
+  "upload": {
+    "title": "Upload and Certify Evidence",
+    "dragDrop": "Drag a file here or click to select",
+    "dropHere": "Drop the file here",
+    "clickToSelect": "Click to select",
+    "supportedFormats": "Supported formats: {{formats}}",
+    "maxSize": "Max size: {{size}}",
+    "success": {
+      "title": "File uploaded successfully!"
+    },
+    "error": {
+      "title": "Error uploading file"
+    },
+    "actions": {
+      "remove": "Remove file",
+      "tryAgain": "Try again"
+    },
+    "validationError": {
+      "required": "You must select a file",
+      "tooLarge": "File is too large (max {{size}})",
+      "invalidType": "File type not allowed"
+    }
+  },
+  "hash": {
+    "calculating": "Calculating hash...",
+    "progress": "Progress: {{percentage}}%",
+    "completed": "Hash calculated",
+    "sha256": "SHA-256",
+    "copyHash": "Copy hash",
+    "hashCopied": "Hash copied to clipboard"
+  },
+  "metadata": {
+    "title": "Title",
+    "titlePlaceholder": "Optional title for the evidence",
+    "tag": "Tag",
+    "tagPlaceholder": "Categorization tag",
+    "note": "Notes",
+    "notePlaceholder": "Additional notes about the evidence",
+    "validation": {
+      "titleTooLong": "Title cannot exceed {{max}} characters",
+      "tagTooLong": "Tag cannot exceed {{max}} characters",
+      "noteTooLong": "Notes cannot exceed {{max}} characters"
+    }
+  },
+  "certificate": {
+    "title": "Evidence Certificate",
+    "certify": "Certify Evidence",
+    "certified": "Evidence Certified",
+    "id": "Certificate ID",
+    "hash": "SHA-256 Hash",
+    "filename": "Filename",
+    "size": "Size",
+    "date": "Certification date",
+    "qrCode": "QR Code",
+    "verifyUrl": "Verification URL",
+    "copyId": "Copy ID",
+    "idCopied": "ID copied to clipboard"
+  },
+  "history": {
+    "title": "Evidence History",
+    "noResults": "No evidence registered",
+    "noResultsDescription": "Start by uploading your first digital evidence",
+    "noResultsFiltered": "No results found",
+    "tryDifferentFilters": "Try different filters or search terms",
+    "search": {
+      "placeholder": "Search by name, title or hash..."
+    },
+    "filters": {
+      "allTags": "All tags",
+      "clear": "Clear filters"
+    },
+    "view": {
+      "cards": "Cards",
+      "table": "Table"
+    },
+    "results": {
+      "count": "{{count}} of {{total}} evidences"
+    },
+    "table": {
+      "date": "Date",
+      "filename": "File",
+      "size": "Size",
+      "hash": "Hash",
+      "tag": "Tag",
+      "actions": "Actions"
+    },
+    "pagination": {
+      "page": "Page {{current}} of {{total}}",
+      "showing": "Showing {{start}}-{{end}} of {{total}} results",
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+  "verify": {
+    "title": "Verify Evidence",
+    "subtitle": "Enter an ID or hash to verify evidence",
+    "inputPlaceholder": "Certificate ID or SHA-256 hash...",
+    "verifyButton": "Verify",
+    "result": {
+      "match": "✓ Verification successful",
+      "mismatch": "✗ No match found",
+      "error": "Error during verification"
+    },
+    "details": {
+      "found": "Evidence found:",
+      "certified": "Certified on {{date}}",
+      "viewCertificate": "View full certificate"
+    }
+  },
+  "duplicate": {
+    "detected": "Duplicate detected",
+    "message": "Evidence with the same hash already exists",
+    "viewExisting": "View existing evidence"
+  },
+  "toast": {
+    "fileCopied": "File copied to clipboard",
+    "evidenceCertified": "Evidence certified successfully",
+    "verificationComplete": "Verification complete",
+    "exportComplete": "Export complete",
+    "operationFailed": "Operation failed",
+    "duplicateDetected": "Duplicate file detected"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light theme",
+    "dark": "Dark theme"
+  },
+  "language": {
+    "toggle": "Change language",
+    "spanish": "Español",
+    "english": "English"
+  },
+  "print": {
+    "title": "Digital Evidence Certificate",
+    "subtitle": "Official certification document",
+    "footer": "This document certifies the integrity of digital evidence using SHA-256 cryptographic hash"
+  },
+  "dashboard": {
+    "hero": {
+      "badge": "Secure Digital Certification",
+      "title": "Protect and Certify Your Digital Evidence",
+      "subtitle": "Advanced notarization system that guarantees the integrity of your files using SHA-256 cryptographic technology",
+      "cta": {
+        "primary": "Certify Evidence",
+        "secondary": "View Demo"
+      }
+    },
+    "stats": {
+      "total": "Total Evidence",
+      "verified": "Successful Verifications",
+      "monthly": "This Month"
+    },
+    "actions": {
+      "newEvidence": "New Evidence",
+      "verify": "Verify",
+      "history": "View History"
+    },
+    "features": {
+      "security": {
+        "title": "Maximum Security",
+        "description": "SHA-256 cryptographic protection that guarantees the integrity of your files"
+      },
+      "speed": {
+        "title": "Fast Processing",
+        "description": "Instant certification with Web Workers technology for maximum performance"
+      },
+      "privacy": {
+        "title": "Total Privacy",
+        "description": "Your files never leave your device, 100% local processing"
+      },
+      "accessibility": {
+        "title": "Accessible to All",
+        "description": "Intuitive and accessible interface, compatible with screen readers"
+      }
+    },
+    "recent": {
+      "title": "Recent Evidence",
+      "empty": "No recent evidence",
+      "viewAll": "View all"
+    }
+  },
+  "nav": {
+    "dashboard": "Home",
+    "newEvidence": "New Evidence",
+    "history": "History",
+    "verify": "Verify"
+  }
+}
